@@ -16,7 +16,7 @@ Next I took a sample goose image from Google Images.  I ran that as input into t
 
 ![](https://github.com/jbvx8/CS5542-labs/blob/master/Documentation/Lab6-FeatureExtractionOutput.jpg)<br><br>
 
-I then used these two vectors as input into the test and train datasets for the fuzzy Image Classification program ([source code here](https://github.com/jbvx8/CS5542-labs/tree/master/Source/Lab6-Classification).  The output was not good for either Decision Tree or Random Forest.  First, the decision tree output:<br><br>
+I then used these two vectors as input into the test and train datasets for the fuzzy Image Classification program ([source code here](https://github.com/jbvx8/CS5542-labs/tree/master/Source/Lab6-Classification)).  The output was not good for either Decision Tree or Random Forest.  First, the decision tree output:<br><br>
 
 ![](https://github.com/jbvx8/CS5542-labs/blob/master/Documentation/Lab6-DToutput.jpg)<br><br>
 
@@ -27,7 +27,7 @@ The output for both had an accuracy of 0% and did not report a confusion matrix.
 
 2. Android application<br><br>
 
-I created an Android application that ran a test bonsai image through the Clarifai and Spark api.  Here is the launch page (run on Samsung Tab2 with Android 6.0.1):<br><br>
+I created an Android application that ran a test bonsai image through the Clarifai and Spark api ([source code here](https://github.com/jbvx8/CS5542-labs/tree/master/Source/Lab6-Android)).  Here is the launch page (run on Samsung Tab2 with Android 6.0.1):<br><br>
 
 ![](https://github.com/jbvx8/CS5542-labs/blob/master/Documentation/Lab6-Android-bonsai-launch.png)<br><br>
 
