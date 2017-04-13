@@ -10,4 +10,5 @@ Spring 2017<br>
 [Lab 6](https://github.com/jbvx8/CS5542-labs/wiki/Lab-6)<br>
 [Lab 7](https://github.com/jbvx8/CS5542-labs/wiki/Lab-7)<br><br>
 
-[Lab 10](https://github.com/jbvx8/CS5542-labs/wiki/Lab-10)
+[Lab 10](https://github.com/jbvx8/CS5542-labs/wiki/Lab-10)<br>
+[Lab 11](https://github.com/jbvx8/CS5542-labs/wiki/Lab-11)
