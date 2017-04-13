@@ -2,7 +2,8 @@ Jackie Batson <br>
 Class ID: 4<br>
 Lab 11<br><br>
 
-TensorFlow Image Captioning<br><br>
+TensorFlow Image Captioning<br>
+[Source code here.](https://github.com/jbvx8/CS5542-labs/tree/master/Source/Lab11) Some files had to be deleted due to size restrictions on github.<br><br>
 
 I used two images, one of J.C. Nichols fountain (like our project) and one of a baseball player swinging.  The output is as follows:<br><br>
 
